@@ -11878,7 +11878,7 @@
           "background": {
             "$colorSchemeToken": "true",
             "$type": "color",
-            "$value": "{color.neutral.400}"
+            "$value": "{color.mastercard.gray.800}"
           }
         },
         "border-radius": {
@@ -14912,7 +14912,7 @@
           "background": {
             "$colorSchemeToken": "true",
             "$type": "color",
-            "$value": "{color.neutral.400}"
+            "$value": "{color.mastercard.gray.800}"
           }
         },
         "border-radius": {
