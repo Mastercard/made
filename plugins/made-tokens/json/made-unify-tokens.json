@@ -21949,7 +21949,7 @@
     {
       "id": "46dd8d3f2aa7eccfe07939804adb14d5b5472087",
       "name": "Default",
-      "group": "Base Primitives",
+      "group": "Base primitives",
       "selectedTokenSets": {
         "Primitives/Base": "enabled"
       },
