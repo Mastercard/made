@@ -2608,7 +2608,7 @@
                 ]
               },
               "$type": "color",
-              "$value": "{color.tw.gray.950}"
+              "$value": "{color.brand.primary}"
             },
             "hover": {
               "$colorSchemeToken": "true",
@@ -2633,13 +2633,13 @@
             "hover": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.background.brand.secondary.active}",
+              "$value": "{color.tw.neutral.700}",
               "$description": "The hover state color for the color.background.brand.secondary.default token. [brand; accent; secondary; hover; mouse over; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.background.brand.primary.active}",
+              "$value": "{color.tw.neutral.950}",
               "$description": "The active state color for the color.background.brand.secondary.default token. [brand; accent; secondary; active; semantic; role; decision; alias;]"
             }
           }
@@ -2794,7 +2794,7 @@
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.background.feedback.discovery.strong.default}",
+                "$value": "{color.tw.violet.800}",
                 "$description": "The hover state color for the color.background.feedback.discovery.strong.default token. [discovery; positive; alert; notification; purple; semantic; role; decision; alias;]"
               },
               "active": {
@@ -3192,7 +3192,7 @@
         },
         "on-color": {
           "$type": "color",
-          "$value": "{color.tw.gray.50}"
+          "$value": "{color.tw.white}"
         },
         "fixed": {
           "$colorSchemeToken": "true",
@@ -6239,7 +6239,7 @@
                 ]
               },
               "$type": "color",
-              "$value": "{color.tw.gray.50}"
+              "$value": "{color.brand.primary}"
             },
             "hover": {
               "$colorSchemeToken": "true",
@@ -6425,7 +6425,7 @@
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.background.feedback.discovery.strong.default}",
+                "$value": "{color.tw.violet.300}",
                 "$description": "The hover state color for the color.background.feedback.discovery.strong.default token. [discovery; positive; alert; notification; purple; semantic; role; decision; alias;]"
               },
               "active": {
@@ -6819,7 +6819,7 @@
         },
         "on-color": {
           "$type": "color",
-          "$value": "{color.tw.gray.950}"
+          "$value": "{color.tw.neutral.900}"
         },
         "success": {
           "$colorSchemeToken": "true",
@@ -9859,7 +9859,7 @@
                 ]
               },
               "$type": "color",
-              "$value": "{color.mastercard.gray.1800}"
+              "$value": "{color.brand.primary}"
             },
             "hover": {
               "$colorSchemeToken": "true",
@@ -9884,7 +9884,7 @@
             "hover": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.background.brand.secondary.active}",
+              "$value": "{color.mastercard.orange.700}",
               "$description": "The hover state color for the color.background.brand.secondary.default token. [brand; accent; secondary; hover; mouse over; semantic; role; decision; alias;]"
             },
             "active": {
@@ -10045,7 +10045,7 @@
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.background.feedback.discovery.strong.default}",
+                "$value": "{color.mastercard.purple.700}",
                 "$description": "The hover state color for the color.background.feedback.discovery.strong.default token. [discovery; positive; alert; notification; purple; semantic; role; decision; alias;]"
               },
               "active": {
@@ -10825,7 +10825,7 @@
         "medium": {
           "padding-x": {
             "$type": "spacing",
-            "$value": "{size-space.6-x}"
+            "$value": "{size-space.5-x}"
           },
           "padding-y": {
             "$componentLevelToken": "true",
@@ -12897,7 +12897,7 @@
                 ]
               },
               "$type": "color",
-              "$value": "{color.mastercard.orange.500}"
+              "$value": "{color.brand.primary}"
             },
             "hover": {
               "$colorSchemeToken": "true",
@@ -13083,7 +13083,7 @@
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.background.feedback.discovery.strong.default}",
+                "$value": "{color.mastercard.purple.300}",
                 "$description": "The hover state color for the color.background.feedback.discovery.strong.default token. [discovery; positive; alert; notification; purple; semantic; role; decision; alias;]"
               },
               "active": {
@@ -13861,7 +13861,7 @@
         "medium": {
           "padding-x": {
             "$type": "spacing",
-            "$value": "{size-space.6-x}"
+            "$value": "{size-space.5-x}"
           },
           "padding-y": {
             "$componentLevelToken": "true",
@@ -15965,14 +15965,32 @@
             },
             "hover": {
               "$colorSchemeToken": "true",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "darken",
+                    "value": "0.15",
+                    "space": "lch"
+                  }
+                }
+              },
               "$type": "color",
-              "$value": "{color.background.brand.secondary.active}",
+              "$value": "{color.background.brand.secondary.default}",
               "$description": "The hover state color for the color.background.brand.secondary.default token. [brand; accent; secondary; hover; mouse over; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "darken",
+                    "value": "0.25",
+                    "space": "lch"
+                  }
+                }
+              },
               "$type": "color",
-              "$value": "{color.background.brand.primary.active}",
+              "$value": "{color.background.brand.secondary.default}",
               "$description": "The active state color for the color.background.brand.secondary.default token. [brand; accent; secondary; active; semantic; role; decision; alias;]"
             }
           }
@@ -16127,7 +16145,7 @@
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.background.feedback.discovery.strong.default}",
+                "$value": "{color.tw.violet.800}",
                 "$description": "The hover state color for the color.background.feedback.discovery.strong.default token. [discovery; positive; alert; notification; purple; semantic; role; decision; alias;]"
               },
               "active": {
@@ -19022,14 +19040,32 @@
             },
             "hover": {
               "$colorSchemeToken": "true",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "lighten",
+                    "value": "0.15",
+                    "space": "lch"
+                  }
+                }
+              },
               "$type": "color",
-              "$value": "{color.tw.neutral.100}",
+              "$value": "{color.background.brand.secondary.default}",
               "$description": "The hover state color for the color.background.brand.secondary.default token. [brand; accent; secondary; hover; mouse over; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "lighten",
+                    "value": "0.25",
+                    "space": "lch"
+                  }
+                }
+              },
               "$type": "color",
-              "$value": "{color.tw.neutral.200}",
+              "$value": "{color.background.brand.secondary.default}",
               "$description": "The active state color for the color.background.brand.secondary.default token. [brand; accent; secondary; active; semantic; role; decision; alias;]"
             }
           }
@@ -19184,7 +19220,7 @@
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.background.feedback.discovery.strong.default}",
+                "$value": "{color.tw.violet.300}",
                 "$description": "The hover state color for the color.background.feedback.discovery.strong.default token. [discovery; positive; alert; notification; purple; semantic; role; decision; alias;]"
               },
               "active": {
