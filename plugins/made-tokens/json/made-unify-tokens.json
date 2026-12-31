@@ -11878,7 +11878,7 @@
           "background": {
             "$colorSchemeToken": "true",
             "$type": "color",
-            "$value": "{color.neutral.400}"
+            "$value": "{color.tw.neutral.400}"
           }
         },
         "border-radius": {
@@ -14912,7 +14912,7 @@
           "background": {
             "$colorSchemeToken": "true",
             "$type": "color",
-            "$value": "{color.neutral.400}"
+            "$value": "{color.tw.neutral.400}"
           }
         },
         "border-radius": {
@@ -15865,7 +15865,7 @@
           },
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.gray.1800}",
+          "$value": "{color.mastercard.gray.1800}",
           "$description": "The background color for temporary overlays that can be applied to Unify surfaces for the purpose of making content on a surface less prominent. Typically used with Modals, Drawer and Sheet components. [overlay; backdrop; modal background; scrim; semantic; role; decision; alias;]"
         },
         "surface": {
@@ -15913,7 +15913,7 @@
           "inverse": {
             "$colorSchemeToken": "true",
             "$type": "color",
-            "$value": "{color.gray.1800}",
+            "$value": "{color.mastercard.gray.1800}",
             "$description": "An inverted variant of the default surface color, dark in light mode and light in dark mode. It is used as the background color for components such as tooltips. [surface; inverse; inverted; semantic; role; decision; alias;]"
           }
         },
@@ -15982,38 +15982,38 @@
             "default": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-red.100}",
+              "$value": "{color.mastercard.feedback-red.100}",
               "$description": "The default state of the background color that indicates an error or critical state. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
             },
             "hover": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-red.200}",
+              "$value": "{color.mastercard.feedback-red.200}",
               "$description": "The hover state color for the color.background.feedback.danger.default token. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-red.300}",
+              "$value": "{color.mastercard.feedback-red.300}",
               "$description": "The active state color for the color.background.feedback.danger.default token. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
             },
             "strong": {
               "default": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-red.400}",
+                "$value": "{color.mastercard.feedback-red.400}",
                 "$description": "A stronger-emphasis variant of the color.background.feedback.danger.default token, used to indicate an error or critical state. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
               },
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-red.500}",
+                "$value": "{color.mastercard.feedback-red.500}",
                 "$description": "The hover state color for the color.background.feedback.danger.strong.default token. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
               },
               "active": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-red.600}",
+                "$value": "{color.mastercard.feedback-red.600}",
                 "$description": "The active state color for the  color.background.feedback.danger.strong.default token. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
               }
             }
@@ -16041,19 +16041,19 @@
               "default": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.gold.500}",
+                "$value": "{color.mastercard.gold.500}",
                 "$description": "A stronger-emphasis variant of the color.background.feedback.warning.default token, used to indicate a warning or caution. [warning; attention; caution; notice; alert; notification; yellow; semantic; role; decision; alias;]"
               },
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.gold.600}",
+                "$value": "{color.mastercard.gold.600}",
                 "$description": "The hover state color for the color.background.feedback.warning.strong.default token. [warning; attention; caution; notice; alert; notification; yellow; semantic; role; decision; alias;]"
               },
               "active": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.gold.700}",
+                "$value": "{color.mastercard.gold.700}",
                 "$description": "The active state color for the color.background.feedback.warning.strong.default token. [warning; attention; caution; notice; alert; notification; yellow; semantic; role; decision; alias;]"
               }
             }
@@ -16062,38 +16062,38 @@
             "default": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-green.100}",
+              "$value": "{color.mastercard.feedback-green.100}",
               "$description": "The background color for the default state of elements indicating a favorable outcome or a successfully completed action. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
             },
             "hover": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-green.200}",
+              "$value": "{color.mastercard.feedback-green.200}",
               "$description": "The hover state color for the color.background.feedback.success.default token. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-green.300}",
+              "$value": "{color.mastercard.feedback-green.300}",
               "$description": "The active state color for the  color.background.feedback.success.default token. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
             },
             "strong": {
               "default": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-green.400}",
+                "$value": "{color.mastercard.feedback-green.400}",
                 "$description": "A stronger-emphasis variant of the color.background.feedback.success.default token, used to indicate a favorable outcome or a successfully completed action. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
               },
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-green.500}",
+                "$value": "{color.mastercard.feedback-green.500}",
                 "$description": "The hover state color for the color.background.feedback.success.strong token. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
               },
               "active": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-green.600}",
+                "$value": "{color.mastercard.feedback-green.600}",
                 "$description": "The active state color for the  color.background.feedback.success.strong token. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
               }
             }
@@ -16142,38 +16142,38 @@
             "default": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-blue.100}",
+              "$value": "{color.mastercard.feedback-blue.100}",
               "$description": "The background color for the default state of elements indicating important information or something in progress. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
             },
             "hover": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-blue.200}",
+              "$value": "{color.mastercard.feedback-blue.200}",
               "$description": "The hover state color for the color.background.feedback.information.default token. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-blue.300}",
+              "$value": "{color.mastercard.feedback-blue.300}",
               "$description": "The active state color for the color.background.feedback.information.default token. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
             },
             "strong": {
               "default": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-blue.600}",
+                "$value": "{color.mastercard.feedback-blue.600}",
                 "$description": "A stronger-emphasis variant of the color.background.feedback.information.strong.default token, used to indicate important information or something in progress. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
               },
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-blue.700}",
+                "$value": "{color.mastercard.feedback-blue.700}",
                 "$description": "The hover state color for the color.background.feedback.information.strong.default token. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
               },
               "active": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-blue.900}",
+                "$value": "{color.mastercard.feedback-blue.900}",
                 "$description": "The active state color for the color.background.feedback.information.strong.default token. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
               }
             }
@@ -16201,19 +16201,19 @@
               "default": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.gray.1700}",
+                "$value": "{color.mastercard.gray.1700}",
                 "$description": "A stronger-emphasis variant of the color.background.feedback.neutral.default token, used to indicate neutral feedback. [neutral; subtle; muted; monochrome; positive; alert; notification; gray; grey; semantic; role; decision; alias;]"
               },
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.gray.1500}",
+                "$value": "{color.mastercard.gray.1500}",
                 "$description": "The hover state color for the color.background.feedback.neutral.strong.default token. [neutral; subtle; muted; monochrome; positive; alert; notification; gray; grey; semantic; role; decision; alias;]"
               },
               "active": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.gray.1800}",
+                "$value": "{color.mastercard.gray.1800}",
                 "$description": "The active state color for the color.background.feedback.neutral.strong.default token. [neutral; subtle; muted; monochrome; positive; alert; notification; gray; grey; semantic; role; decision; alias;]"
               }
             }
@@ -16320,7 +16320,7 @@
         "information": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-blue.200}",
+          "$value": "{color.mastercard.feedback-blue.200}",
           "$description": "The color for borders that indicate information, something in progress, or a non-destructive action. Use it for components like alerts and badges or in areas where information should be communicated subtly with low contrast. [border; outline; stroke; information; feedback; blue; semantic; role; decision; alias;]"
         },
         "information-strong": {
@@ -16423,7 +16423,7 @@
         "information": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-blue.700}",
+          "$value": "{color.mastercard.feedback-blue.700}",
           "$description": "The information type color for icons. [icon; pictogram; svg; information; feedback; blue; semantic; role; decision; alias;]"
         },
         "discovery": {
@@ -16449,7 +16449,7 @@
         "primary": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.gray.1800}",
+          "$value": "{color.mastercard.gray.1800}",
           "$description": "The primary color for text, used for body copy, headers, and all non-interactive text. [text; copy; content; heading; header; body; primary; main; semantic; role; decision; alias;]"
         },
         "secondary": {
@@ -16479,13 +16479,13 @@
         "helper": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.gray.1200}",
+          "$value": "{color.mastercard.gray.1200}",
           "$description": "The tertiary color for text, used for non-interactive text. [text; copy; content; helper; tertiary; semantic; role; decision; alias;]"
         },
         "neutral": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.gray.1700}",
+          "$value": "{color.mastercard.gray.1700}",
           "$description": "The quaternary color for text, used for non-interactive text. [text; copy; content; neutral; quaternary; semantic; role; decision; alias;]"
         },
         "selection-bg": {
@@ -16530,7 +16530,7 @@
         "information": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-blue.800}",
+          "$value": "{color.mastercard.feedback-blue.800}",
           "$description": "The information type color for text. [text; information; feedback; blue; semantic; role; decision; alias;]"
         },
         "discovery": {
@@ -16558,7 +16558,7 @@
             }
           },
           "$type": "color",
-          "$value": "{color.gray.1800}",
+          "$value": "{color.mastercard.gray.1800}",
           "$description": "This token is for the color of a shadow. \"Subtle\" is the lowest level of shadow opacity. "
         },
         "medium": {
@@ -16572,7 +16572,7 @@
             }
           },
           "$type": "color",
-          "$value": "{color.gray.1800}"
+          "$value": "{color.mastercard.gray.1800}"
         },
         "strong": {
           "$extensions": {
@@ -16585,7 +16585,7 @@
             }
           },
           "$type": "color",
-          "$value": "{color.gray.1800}"
+          "$value": "{color.mastercard.gray.1800}"
         }
       },
       "box-shadow": {
@@ -16862,7 +16862,7 @@
           "contrast-high": {
             "text-color": {
               "$type": "color",
-              "$value": "{color.gray.1800}",
+              "$value": "{color.mastercard.gray.1800}",
               "$description": "Text color for Warning badges in their High Contrast variant style. "
             }
           }
@@ -17475,7 +17475,7 @@
             "text-color": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.gray.1600}",
+              "$value": "{color.mastercard.gray.1600}",
               "$description": "The color for the default state of neutral-style links and interactive text. [text; link; href; cta text; interactive text; neutral; semantic; role; decision; alias;]"
             }
           },
@@ -17483,7 +17483,7 @@
             "text-color": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.gray.1400}",
+              "$value": "{color.mastercard.gray.1400}",
               "$description": "The hover state color for the color.link.neutral.default token. [text; link; href; cta text; interactive text; hover; semantic; role; decision; alias;]"
             }
           },
@@ -17491,7 +17491,7 @@
             "text-color": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.gray.1800}",
+              "$value": "{color.mastercard.gray.1800}",
               "$description": "The active state color for the color.link.neutral.default token. [text; link; href; cta text; interactive text; active; semantic; role; decision; alias;]"
             }
           },
@@ -17911,7 +17911,7 @@
           "box-shadow": {
             "$componentLevelToken": "true",
             "$type": "boxShadow",
-            "$value": "{box-shadow.default}"
+            "$value": "{box-shadow.small}"
           }
         },
         "track-fill": {
@@ -18320,7 +18320,7 @@
           "contrast-high": {
             "text-color": {
               "$type": "color",
-              "$value": "{color.gray.07}",
+              "$value": "{color.mastercard.gray.1800}",
               "$description": "Text color for Warning Tags in their High Contrast variant style. "
             }
           }
@@ -19039,38 +19039,38 @@
             "default": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-red.900}",
+              "$value": "{color.mastercard.feedback-red.900}",
               "$description": "The default state of the background color that indicates an error or critical state. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
             },
             "hover": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-red.900}",
+              "$value": "{color.mastercard.feedback-red.900}",
               "$description": "The hover state color for the color.background.feedback.danger.default token. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-red.800}",
+              "$value": "{color.mastercard.feedback-red.800}",
               "$description": "The active state color for the color.background.feedback.danger.default token. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
             },
             "strong": {
               "default": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-red.400}",
+                "$value": "{color.mastercard.feedback-red.400}",
                 "$description": "A stronger-emphasis variant of the color.background.feedback.danger.default token, used to indicate an error or critical state. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
               },
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-red.300}",
+                "$value": "{color.mastercard.feedback-red.300}",
                 "$description": "The hover state color for the color.background.feedback.danger.strong.default token. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
               },
               "active": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-red.200}",
+                "$value": "{color.mastercard.feedback-red.200}",
                 "$description": "The active state color for the  color.background.feedback.danger.strong.default token. [danger; error; destructive; critical; negative; alert; notification; red; semantic; role; decision; alias;]"
               }
             }
@@ -19125,32 +19125,32 @@
             "hover": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-green.900}",
+              "$value": "{color.mastercard.feedback-green.900}",
               "$description": "The hover state color for the color.background.feedback.success.default token. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-green.800}",
+              "$value": "{color.mastercard.feedback-green.800}",
               "$description": "The active state color for the  color.background.feedback.success.default token. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
             },
             "strong": {
               "default": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-green.500}",
+                "$value": "{color.mastercard.feedback-green.500}",
                 "$description": "A stronger-emphasis variant of the color.background.feedback.success.default token, used to indicate a favorable outcome or a successfully completed action. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
               },
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-green.400}",
+                "$value": "{color.mastercard.feedback-green.400}",
                 "$description": "The hover state color for the color.background.feedback.success.strong token. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
               },
               "active": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-green.300}",
+                "$value": "{color.mastercard.feedback-green.300}",
                 "$description": "The active state color for the  color.background.feedback.success.strong token. [success; positive; completion; finish; alert; notification; green; semantic; role; decision; alias;]"
               }
             }
@@ -19205,32 +19205,32 @@
             "hover": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-blue.900}",
+              "$value": "{color.mastercard.feedback-blue.900}",
               "$description": "The hover state color for the color.background.feedback.information.default token. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
             },
             "active": {
               "$colorSchemeToken": "true",
               "$type": "color",
-              "$value": "{color.feedback-blue.800}",
+              "$value": "{color.mastercard.feedback-blue.800}",
               "$description": "The active state color for the color.background.feedback.information.default token. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
             },
             "strong": {
               "default": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-blue.400}",
+                "$value": "{color.mastercard.feedback-blue.400}",
                 "$description": "A stronger-emphasis variant of the color.background.feedback.information.strong.default token, used to indicate important information or something in progress. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
               },
               "hover": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-blue.300}",
+                "$value": "{color.mastercard.feedback-blue.300}",
                 "$description": "The hover state color for the color.background.feedback.information.strong.default token. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
               },
               "active": {
                 "$colorSchemeToken": "true",
                 "$type": "color",
-                "$value": "{color.feedback-blue.200}",
+                "$value": "{color.mastercard.feedback-blue.200}",
                 "$description": "The active state color for the color.background.feedback.information.strong.default token. [information; positive; alert; notification; blue; semantic; role; decision; alias;]"
               }
             }
@@ -19359,25 +19359,25 @@
         "success": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-green.900}",
+          "$value": "{color.mastercard.feedback-green.900}",
           "$description": "The color for borders that indicate a successful or positive state. Use it for components like alerts and badges or in areas where success should be communicated subtly with low contrast. [border; outline; stroke; success; positive; feedback; green; semantic; role; decision; alias;]"
         },
         "success-strong": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-green.500}",
+          "$value": "{color.mastercard.feedback-green.500}",
           "$description": "The color for borders that indicate a successful or positive state, such as validated inputs or completed actions. Use it for form fields, status indicators, or other components where success needs to be clearly conveyed. [border; outline; stroke; success; positive; feedback; green; semantic; role; decision; alias;]"
         },
         "danger": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-red.900}",
+          "$value": "{color.mastercard.feedback-red.900}",
           "$description": "The color for borders that indicate an error, danger, invalid state, or destructive action. Use it for components like alerts and badges or in areas where errors should be communicated subtly with low contrast. [border; outline; stroke; danger; error; feedback; red; semantic; role; decision; alias;]"
         },
         "danger-strong": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-red.400}",
+          "$value": "{color.mastercard.feedback-red.400}",
           "$description": "The color for borders that indicate an error or invalid state, or a destructive action, such as failed form validation or error messages. Use it for form fields, status indicators, or components where errors needs to be clearly conveyed. [border; outline; stroke; danger; error; feedback; red; semantic; role; decision; alias;]"
         },
         "warning": {
@@ -19395,13 +19395,13 @@
         "information": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-blue.900}",
+          "$value": "{color.mastercard.feedback-blue.900}",
           "$description": "The color for borders that indicate information, something in progress, or a non-destructive action. Use it for components like alerts and badges or in areas where information should be communicated subtly with low contrast. [border; outline; stroke; information; feedback; blue; semantic; role; decision; alias;]"
         },
         "information-strong": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-blue.400}",
+          "$value": "{color.mastercard.feedback-blue.400}",
           "$description": "The color for borders that indicate information, something in progress, or a non-destructive action. Use it for components like alerts and badges or in areas where information need to be clearly conveyed. [border; outline; stroke; information; feedback; blue; semantic; role; decision; alias;]"
         },
         "discovery": {
@@ -19480,13 +19480,13 @@
         "success": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-green.300}",
+          "$value": "{color.mastercard.feedback-green.300}",
           "$description": "The success state color for icons. [icon; pictogram; svg; success; positive; feedback; green; semantic; role; decision; alias;]"
         },
         "danger": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-red.300}",
+          "$value": "{color.mastercard.feedback-red.300}",
           "$description": "The danger or error state color for icons. [icon; pictogram; svg; danger; negative; error; destructive; feedback; red; semantic; role; decision; alias;]"
         },
         "warning": {
@@ -19498,7 +19498,7 @@
         "information": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-blue.300}",
+          "$value": "{color.mastercard.feedback-blue.300}",
           "$description": "The information type color for icons. [icon; pictogram; svg; information; feedback; blue; semantic; role; decision; alias;]"
         },
         "discovery": {
@@ -19586,13 +19586,13 @@
         "success": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-green.400}",
+          "$value": "{color.mastercard.feedback-green.400}",
           "$description": "The success state color for text. [text; success; positive; feedback; green; semantic; role; decision; alias;]"
         },
         "danger": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-red.400}",
+          "$value": "{color.mastercard.feedback-red.400}",
           "$description": "The danger or error state color for text. [text; danger; negative; error; destructive; feedback; red; semantic; role; decision; alias;]"
         },
         "warning": {
@@ -19604,7 +19604,7 @@
         "information": {
           "$colorSchemeToken": "true",
           "$type": "color",
-          "$value": "{color.feedback-blue.400}",
+          "$value": "{color.mastercard.feedback-blue.400}",
           "$description": "The information type color for text. [text; information; feedback; blue; semantic; role; decision; alias;]"
         },
         "discovery": {
@@ -19632,7 +19632,7 @@
             }
           },
           "$type": "color",
-          "$value": "{color.gray.1800}"
+          "$value": "{color.mastercard.gray.1800}"
         },
         "medium": {
           "$extensions": {
@@ -19645,7 +19645,7 @@
             }
           },
           "$type": "color",
-          "$value": "{color.gray.1800}"
+          "$value": "{color.mastercard.gray.1800}"
         },
         "strong": {
           "$extensions": {
@@ -19658,7 +19658,7 @@
             }
           },
           "$type": "color",
-          "$value": "{color.gray.1800}"
+          "$value": "{color.mastercard.gray.1800}"
         }
       },
       "box-shadow": {
@@ -19935,7 +19935,7 @@
           "contrast-high": {
             "text-color": {
               "$type": "color",
-              "$value": "{color.gray.1800}",
+              "$value": "{color.mastercard.gray.1800}",
               "$description": "Text color for Warning badges in their High Contrast variant style. "
             }
           }
@@ -20984,7 +20984,7 @@
           "box-shadow": {
             "$componentLevelToken": "true",
             "$type": "boxShadow",
-            "$value": "{box-shadow.default}"
+            "$value": "{box-shadow.small}"
           }
         },
         "track-fill": {
@@ -21320,7 +21320,7 @@
           },
           "background": {
             "$type": "color",
-            "$value": "{color.gray.1500}",
+            "$value": "{color.mastercard.gray.1500}",
             "$description": "Background color of tabs component group in its contained style. "
           }
         },
@@ -21393,7 +21393,7 @@
           "contrast-high": {
             "text-color": {
               "$type": "color",
-              "$value": "{color.gray.07}",
+              "$value": "{color.mastercard.gray.1800}",
               "$description": "Text color for Warning Tags in their High Contrast variant style. "
             }
           }
@@ -22467,6 +22467,7 @@
       "selectedTokenSets": {
         "Primitives/Base": "source",
         "Primitives/Mastercard": "source",
+        "Primitives/Unify": "source",
         "Theme/Unify/Light": "enabled",
         "Theme/Mastercard/Light": "enabled"
       },
@@ -22945,40 +22946,10 @@
       "selectedTokenSets": {
         "Primitives/Base": "source",
         "Primitives/Mastercard": "source",
+        "Primitives/Unify": "source",
         "Theme/Mastercard/Light": "enabled"
       },
-      "$figmaStyleReferences": {
-        "component.accordion.contained.box-shadow": "S:ad139589a39bebde7f5080b3ee1d5903701a76d0,",
-        "component.alert.banner.box-shadow": "S:c20f3ba1f47cc0c78d21880a66ccfef2cff8b5ca,",
-        "component.alert.toast.box-shadow": "S:af8e2dfa5c8f5b8df122f768d3a3f5d6c29c6ca8,",
-        "component.avatar.box-shadow": "S:7fac0230ee004343a5daf4367505aa41d16b2367,",
-        "component.badge.box-shadow": "S:20c92bf3d46274603ac48521ca6a15161dc5e5d9,",
-        "component.button.box-shadow": "S:4e63b09c5b8ff4e8c07854d58029a307c2e9c198,",
-        "component.card.box-shadow": "S:92ffde1a81d0b7eba31be3931cf26f5c3756c371,",
-        "component.checkbox.box-shadow": "S:072fdad54c7a306093c0c8298b3b6aa129a36ca6,",
-        "component.date-picker.box-shadow": "S:64ff2d7559ce084e93cbfda18b92ab6cb1043d79,",
-        "component.drawer.box-shadow": "S:406f6c868b6fbc44fc9c1688bb57d2e53d7d1cbd,",
-        "component.file-upload.box-shadow": "S:743ec6c60d7968b0c7cb3ce5810c42063977e3a8,",
-        "component.form-control.box-shadow": "S:d661b4111c7294cba41c6ed243205bdb4af4328f,",
-        "component.listbox.box-shadow": "S:7cc8a5f2d5c999411e0eaa64278b3aa0fcd133c3,",
-        "component.modal.box-shadow": "S:1c047070192d7e324893d4c28367fb8c6d7fba2d,",
-        "component.pagination.item-active.box-shadow": "S:118b196a3f1fa22838ba3295cffc76e128def993,",
-        "component.radio.box-shadow": "S:e323f289c8ee099698c0ed0b87bdcb01d8f3e5ee,",
-        "component.range.thumb.box-shadow": "S:21ed9a706428db7456fb4f582a875fec10734806,",
-        "component.sheet.box-shadow": "S:0d45e10a935bd52ddaab4c527bbe42794d2850d1,",
-        "component.table.box-shadow": "S:533c5b4243e72a2f45d971fc1b6f8a7e7931d2b8,",
-        "component.tabs.contained.item.box-shadow": "S:39112aad329aef7bf53be785a813ba8cc6aae2b4,",
-        "component.tag.box-shadow": "S:058491b186fd3566f38d7abecc1e396d80b0c057,",
-        "component.toggle.thumb.box-shadow": "S:938dd8e3b19afa1a00d5252d48cb417a253df06b,",
-        "component.toggle.box-shadow": "S:0192e1465e22904654221d319fa2d958288da223,",
-        "component.tooltip.box-shadow": "S:4c01a3cba6e74c2307999cd85b8a2eeee316b5b4,",
-        "box-shadow.none": "S:d5145531e4c0857f986f6d2ba1ab485936edb55d,",
-        "box-shadow.global": "S:00b4357d1e8f118e88f6439d31dc8ff4c4fc3ed4,",
-        "box-shadow.small": "S:702e3447885f4254d1814bc9770a5ba745a9d2ec,",
-        "box-shadow.medium": "S:02b1bc42bb56c14ba6dc6ac688213a8e423a7631,",
-        "box-shadow.large": "S:c8fee53d8da4ad68cc3accbee8120fee8ffd9af3,",
-        "box-shadow.x-large": "S:c5f262a7745fd1769dab05f65bae4c5d808e4c8e,"
-      },
+      "$figmaStyleReferences": {},
       "$figmaVariableReferences": {
         "color.brand.primary": "e207f76a0de0ecb0926b9f759363b3e876e07b79",
         "color.brand.secondary": "0422617f5aa4ab6e0ebf32ae2cd6aac18b9f4afc",
@@ -23456,73 +23427,7 @@
         "Primitives/Unify": "source",
         "Theme/Unify/Light": "enabled"
       },
-      "$figmaStyleReferences": {
-        "heading.h1": "S:86af1bd89573eadc9c3ebf9c32024568bc41896e,",
-        "heading.h2": "S:3453e862fca5cd5f50c5be6db19684b4d600788a,",
-        "heading.h3": "S:da0ee81597da3e89182c6b6eaf582ba05463fec0,",
-        "heading.h4": "S:8d052ddd34ac6a7def437383f2a30fa5beee08a5,",
-        "heading.h5": "S:d01cb65df8ff915985b7b57fa84eee1b66bee1f1,",
-        "heading.h6": "S:345af1d3ab555057bbaa3ea905f92c14bd756c24,",
-        "heading.display.h1": "S:66705cd437f82406ec81eb0c78c1442020366929,",
-        "heading.display.h2": "S:185391344fa0bdbae415c34dd9da4fce0c080f5b,",
-        "heading.display.h3": "S:08a6f205bf77d6e637f43d5f5a3402228c42ea8b,",
-        "eyebrow.small": "S:4fb81c865bb6d4264cb1a282c2fcd1e72531f410,",
-        "eyebrow.large": "S:fe89e8b366e5685a0ef0b8d225857c5e262a5fd0,",
-        "link.large.hover": "S:42291079363d2d7d8f7709e0ba046474db3f0d7c,",
-        "link.large.default": "S:e3877739eca27a9b949623ff292a9b13d4c6d974,",
-        "link.medium.hover": "S:aab199bbb445346fe26a67e38920e23ff2ea9ea2,",
-        "link.medium.default": "S:987c072bf14624dbe745420f85f45561251f66fe,",
-        "body.bold.large": "S:8f6e0c88f1aea3cf91fdce23892e37b13fc19a5a,",
-        "body.bold.medium": "S:b1c68eb5531a36ae9c9ba7504cd2129ce5d5bb6a,",
-        "body.bold.small": "S:908ecf8e36e3436778c2e5da790221d51663fc7e,",
-        "body.medium.large": "S:b1dbcf4e4c6ea12e7ae40c38489faea42532bbf2,",
-        "body.medium.medium": "S:a46f68764737e714b305bb13c6611f12bc869e6f,",
-        "body.medium.small": "S:ab3eb824a8cea231066503fce70cad4c61338601,",
-        "body.regular.large": "S:4d52e4ddfb049df1e12a48ccd90c8fdc32709d74,",
-        "body.regular.medium": "S:50dca9559b654f4d6cdc91c2a0f5c70eccb29d50,",
-        "body.regular.small": "S:4da1d765febec3a5d63afdf0f4372969ccccd317,",
-        "body.secondary.large": "S:f3d4c4e024d768c9eb008e1936adc847577ef575,",
-        "body.secondary.medium": "S:32275a705ed8d1814cfd08013aced762a01c2a25,",
-        "body.secondary.small": "S:f48e995d39efe2703f7942ced180f703c8864785,",
-        "label.bold.medium": "S:5bb3cc16c47cd5dc488812efbf3c406a2d1b6335,",
-        "label.bold.small": "S:523314952ac45f445f794c7fcac893b0c35cc352,",
-        "label.medium.medium": "S:8b2ed08a70235d58e2d866bc356f1497d1f7506c,",
-        "label.medium.small": "S:8b59a1d4e939a86b0e26eddb4dbfd29c97ba987e,",
-        "label.regular.medium": "S:ea8ad81d9cae13e133e7e0d845994fc563c544e8,",
-        "label.regular.small": "S:f088d8a104c0598570dee637e4d62f0bb2dde079,",
-        "label.secondary.medium": "S:3d4cc4b8994a6de9302b798deaae801767991488,",
-        "label.secondary.small": "S:325ba91955983cf4d1afc9557bdbf8022046455e,",
-        "component.accordion.contained.box-shadow": "S:ad139589a39bebde7f5080b3ee1d5903701a76d0,",
-        "component.alert.banner.box-shadow": "S:c20f3ba1f47cc0c78d21880a66ccfef2cff8b5ca,",
-        "component.alert.toast.box-shadow": "S:af8e2dfa5c8f5b8df122f768d3a3f5d6c29c6ca8,",
-        "component.avatar.box-shadow": "S:7fac0230ee004343a5daf4367505aa41d16b2367,",
-        "component.badge.box-shadow": "S:20c92bf3d46274603ac48521ca6a15161dc5e5d9,",
-        "component.button.box-shadow": "S:4e63b09c5b8ff4e8c07854d58029a307c2e9c198,",
-        "component.card.box-shadow": "S:92ffde1a81d0b7eba31be3931cf26f5c3756c371,",
-        "component.checkbox.box-shadow": "S:072fdad54c7a306093c0c8298b3b6aa129a36ca6,",
-        "component.date-picker.box-shadow": "S:64ff2d7559ce084e93cbfda18b92ab6cb1043d79,",
-        "component.drawer.box-shadow": "S:406f6c868b6fbc44fc9c1688bb57d2e53d7d1cbd,",
-        "component.file-upload.box-shadow": "S:743ec6c60d7968b0c7cb3ce5810c42063977e3a8,",
-        "component.form-control.box-shadow": "S:d661b4111c7294cba41c6ed243205bdb4af4328f,",
-        "component.listbox.box-shadow": "S:7cc8a5f2d5c999411e0eaa64278b3aa0fcd133c3,",
-        "component.modal.box-shadow": "S:1c047070192d7e324893d4c28367fb8c6d7fba2d,",
-        "component.pagination.item-active.box-shadow": "S:118b196a3f1fa22838ba3295cffc76e128def993,",
-        "component.radio.box-shadow": "S:e323f289c8ee099698c0ed0b87bdcb01d8f3e5ee,",
-        "component.range.thumb.box-shadow": "S:21ed9a706428db7456fb4f582a875fec10734806,",
-        "component.sheet.box-shadow": "S:0d45e10a935bd52ddaab4c527bbe42794d2850d1,",
-        "component.table.box-shadow": "S:533c5b4243e72a2f45d971fc1b6f8a7e7931d2b8,",
-        "component.tabs.contained.item.box-shadow": "S:39112aad329aef7bf53be785a813ba8cc6aae2b4,",
-        "component.tag.box-shadow": "S:058491b186fd3566f38d7abecc1e396d80b0c057,",
-        "component.toggle.thumb.box-shadow": "S:938dd8e3b19afa1a00d5252d48cb417a253df06b,",
-        "component.toggle.box-shadow": "S:0192e1465e22904654221d319fa2d958288da223,",
-        "component.tooltip.box-shadow": "S:4c01a3cba6e74c2307999cd85b8a2eeee316b5b4,",
-        "box-shadow.none": "S:d5145531e4c0857f986f6d2ba1ab485936edb55d,",
-        "box-shadow.global": "S:00b4357d1e8f118e88f6439d31dc8ff4c4fc3ed4,",
-        "box-shadow.small": "S:702e3447885f4254d1814bc9770a5ba745a9d2ec,",
-        "box-shadow.medium": "S:02b1bc42bb56c14ba6dc6ac688213a8e423a7631,",
-        "box-shadow.large": "S:c8fee53d8da4ad68cc3accbee8120fee8ffd9af3,",
-        "box-shadow.x-large": "S:c5f262a7745fd1769dab05f65bae4c5d808e4c8e,"
-      },
+      "$figmaStyleReferences": {},
       "$figmaVariableReferences": {
         "color.brand.primary": "e207f76a0de0ecb0926b9f759363b3e876e07b79",
         "color.brand.secondary": "0422617f5aa4ab6e0ebf32ae2cd6aac18b9f4afc",
@@ -23997,42 +23902,12 @@
       "group": "Partnerbank",
       "selectedTokenSets": {
         "Primitives/Base": "source",
+        "Primitives/Mastercard": "source",
         "Primitives/Unify": "source",
         "Primitives/Partnerbank": "source",
         "Theme/Partnerbank/Light": "enabled"
       },
-      "$figmaStyleReferences": {
-        "component.accordion.contained.box-shadow": "S:ad139589a39bebde7f5080b3ee1d5903701a76d0,",
-        "component.alert.banner.box-shadow": "S:c20f3ba1f47cc0c78d21880a66ccfef2cff8b5ca,",
-        "component.alert.toast.box-shadow": "S:af8e2dfa5c8f5b8df122f768d3a3f5d6c29c6ca8,",
-        "component.avatar.box-shadow": "S:7fac0230ee004343a5daf4367505aa41d16b2367,",
-        "component.badge.box-shadow": "S:20c92bf3d46274603ac48521ca6a15161dc5e5d9,",
-        "component.button.box-shadow": "S:4e63b09c5b8ff4e8c07854d58029a307c2e9c198,",
-        "component.card.box-shadow": "S:92ffde1a81d0b7eba31be3931cf26f5c3756c371,",
-        "component.checkbox.box-shadow": "S:072fdad54c7a306093c0c8298b3b6aa129a36ca6,",
-        "component.date-picker.box-shadow": "S:64ff2d7559ce084e93cbfda18b92ab6cb1043d79,",
-        "component.drawer.box-shadow": "S:406f6c868b6fbc44fc9c1688bb57d2e53d7d1cbd,",
-        "component.file-upload.box-shadow": "S:743ec6c60d7968b0c7cb3ce5810c42063977e3a8,",
-        "component.form-control.box-shadow": "S:d661b4111c7294cba41c6ed243205bdb4af4328f,",
-        "component.listbox.box-shadow": "S:7cc8a5f2d5c999411e0eaa64278b3aa0fcd133c3,",
-        "component.modal.box-shadow": "S:1c047070192d7e324893d4c28367fb8c6d7fba2d,",
-        "component.pagination.item-active.box-shadow": "S:118b196a3f1fa22838ba3295cffc76e128def993,",
-        "component.radio.box-shadow": "S:e323f289c8ee099698c0ed0b87bdcb01d8f3e5ee,",
-        "component.range.thumb.box-shadow": "S:21ed9a706428db7456fb4f582a875fec10734806,",
-        "component.sheet.box-shadow": "S:0d45e10a935bd52ddaab4c527bbe42794d2850d1,",
-        "component.table.box-shadow": "S:533c5b4243e72a2f45d971fc1b6f8a7e7931d2b8,",
-        "component.tabs.contained.item.box-shadow": "S:39112aad329aef7bf53be785a813ba8cc6aae2b4,",
-        "component.tag.box-shadow": "S:058491b186fd3566f38d7abecc1e396d80b0c057,",
-        "component.toggle.thumb.box-shadow": "S:938dd8e3b19afa1a00d5252d48cb417a253df06b,",
-        "component.toggle.box-shadow": "S:0192e1465e22904654221d319fa2d958288da223,",
-        "component.tooltip.box-shadow": "S:4c01a3cba6e74c2307999cd85b8a2eeee316b5b4,",
-        "box-shadow.none": "S:d5145531e4c0857f986f6d2ba1ab485936edb55d,",
-        "box-shadow.global": "S:00b4357d1e8f118e88f6439d31dc8ff4c4fc3ed4,",
-        "box-shadow.small": "S:702e3447885f4254d1814bc9770a5ba745a9d2ec,",
-        "box-shadow.medium": "S:02b1bc42bb56c14ba6dc6ac688213a8e423a7631,",
-        "box-shadow.large": "S:c8fee53d8da4ad68cc3accbee8120fee8ffd9af3,",
-        "box-shadow.x-large": "S:c5f262a7745fd1769dab05f65bae4c5d808e4c8e,"
-      },
+      "$figmaStyleReferences": {},
       "$figmaVariableReferences": {
         "color.brand.primary": "e207f76a0de0ecb0926b9f759363b3e876e07b79",
         "color.brand.secondary": "0422617f5aa4ab6e0ebf32ae2cd6aac18b9f4afc",
@@ -24508,8 +24383,9 @@
       "selectedTokenSets": {
         "Primitives/Base": "source",
         "Primitives/Mastercard": "source",
-        "Theme/Mastercard/Dark": "enabled",
-        "Theme/Unify/Dark": "enabled"
+        "Primitives/Unify": "source",
+        "Theme/Unify/Dark": "enabled",
+        "Theme/Mastercard/Dark": "enabled"
       },
       "$figmaStyleReferences": {},
       "$figmaVariableReferences": {
@@ -24987,40 +24863,10 @@
       "selectedTokenSets": {
         "Primitives/Base": "source",
         "Primitives/Mastercard": "source",
+        "Primitives/Unify": "source",
         "Theme/Mastercard/Dark": "enabled"
       },
-      "$figmaStyleReferences": {
-        "component.accordion.contained.box-shadow": "S:ad139589a39bebde7f5080b3ee1d5903701a76d0,",
-        "component.alert.banner.box-shadow": "S:c20f3ba1f47cc0c78d21880a66ccfef2cff8b5ca,",
-        "component.alert.toast.box-shadow": "S:af8e2dfa5c8f5b8df122f768d3a3f5d6c29c6ca8,",
-        "component.avatar.box-shadow": "S:7fac0230ee004343a5daf4367505aa41d16b2367,",
-        "component.badge.box-shadow": "S:20c92bf3d46274603ac48521ca6a15161dc5e5d9,",
-        "component.button.box-shadow": "S:4e63b09c5b8ff4e8c07854d58029a307c2e9c198,",
-        "component.card.box-shadow": "S:92ffde1a81d0b7eba31be3931cf26f5c3756c371,",
-        "component.checkbox.box-shadow": "S:072fdad54c7a306093c0c8298b3b6aa129a36ca6,",
-        "component.date-picker.box-shadow": "S:64ff2d7559ce084e93cbfda18b92ab6cb1043d79,",
-        "component.drawer.box-shadow": "S:406f6c868b6fbc44fc9c1688bb57d2e53d7d1cbd,",
-        "component.file-upload.box-shadow": "S:743ec6c60d7968b0c7cb3ce5810c42063977e3a8,",
-        "component.form-control.box-shadow": "S:d661b4111c7294cba41c6ed243205bdb4af4328f,",
-        "component.listbox.box-shadow": "S:7cc8a5f2d5c999411e0eaa64278b3aa0fcd133c3,",
-        "component.modal.box-shadow": "S:1c047070192d7e324893d4c28367fb8c6d7fba2d,",
-        "component.pagination.item-active.box-shadow": "S:118b196a3f1fa22838ba3295cffc76e128def993,",
-        "component.radio.box-shadow": "S:e323f289c8ee099698c0ed0b87bdcb01d8f3e5ee,",
-        "component.range.thumb.box-shadow": "S:21ed9a706428db7456fb4f582a875fec10734806,",
-        "component.sheet.box-shadow": "S:0d45e10a935bd52ddaab4c527bbe42794d2850d1,",
-        "component.table.box-shadow": "S:533c5b4243e72a2f45d971fc1b6f8a7e7931d2b8,",
-        "component.tabs.contained.item.box-shadow": "S:39112aad329aef7bf53be785a813ba8cc6aae2b4,",
-        "component.tag.box-shadow": "S:058491b186fd3566f38d7abecc1e396d80b0c057,",
-        "component.toggle.thumb.box-shadow": "S:938dd8e3b19afa1a00d5252d48cb417a253df06b,",
-        "component.toggle.box-shadow": "S:0192e1465e22904654221d319fa2d958288da223,",
-        "component.tooltip.box-shadow": "S:4c01a3cba6e74c2307999cd85b8a2eeee316b5b4,",
-        "box-shadow.none": "S:d5145531e4c0857f986f6d2ba1ab485936edb55d,",
-        "box-shadow.global": "S:00b4357d1e8f118e88f6439d31dc8ff4c4fc3ed4,",
-        "box-shadow.small": "S:702e3447885f4254d1814bc9770a5ba745a9d2ec,",
-        "box-shadow.medium": "S:02b1bc42bb56c14ba6dc6ac688213a8e423a7631,",
-        "box-shadow.large": "S:c8fee53d8da4ad68cc3accbee8120fee8ffd9af3,",
-        "box-shadow.x-large": "S:c5f262a7745fd1769dab05f65bae4c5d808e4c8e,"
-      },
+      "$figmaStyleReferences": {},
       "$figmaVariableReferences": {
         "color.brand.primary": "e207f76a0de0ecb0926b9f759363b3e876e07b79",
         "color.brand.secondary": "0422617f5aa4ab6e0ebf32ae2cd6aac18b9f4afc",
@@ -25498,73 +25344,7 @@
         "Theme/Unify/Dark": "enabled",
         "Primitives/Unify": "source"
       },
-      "$figmaStyleReferences": {
-        "heading.h1": "S:86af1bd89573eadc9c3ebf9c32024568bc41896e,",
-        "heading.h2": "S:3453e862fca5cd5f50c5be6db19684b4d600788a,",
-        "heading.h3": "S:da0ee81597da3e89182c6b6eaf582ba05463fec0,",
-        "heading.h4": "S:8d052ddd34ac6a7def437383f2a30fa5beee08a5,",
-        "heading.h5": "S:d01cb65df8ff915985b7b57fa84eee1b66bee1f1,",
-        "heading.h6": "S:345af1d3ab555057bbaa3ea905f92c14bd756c24,",
-        "heading.display.h1": "S:66705cd437f82406ec81eb0c78c1442020366929,",
-        "heading.display.h2": "S:185391344fa0bdbae415c34dd9da4fce0c080f5b,",
-        "heading.display.h3": "S:08a6f205bf77d6e637f43d5f5a3402228c42ea8b,",
-        "eyebrow.small": "S:4fb81c865bb6d4264cb1a282c2fcd1e72531f410,",
-        "eyebrow.large": "S:fe89e8b366e5685a0ef0b8d225857c5e262a5fd0,",
-        "link.large.hover": "S:42291079363d2d7d8f7709e0ba046474db3f0d7c,",
-        "link.large.default": "S:e3877739eca27a9b949623ff292a9b13d4c6d974,",
-        "link.medium.hover": "S:aab199bbb445346fe26a67e38920e23ff2ea9ea2,",
-        "link.medium.default": "S:987c072bf14624dbe745420f85f45561251f66fe,",
-        "body.bold.large": "S:8f6e0c88f1aea3cf91fdce23892e37b13fc19a5a,",
-        "body.bold.medium": "S:b1c68eb5531a36ae9c9ba7504cd2129ce5d5bb6a,",
-        "body.bold.small": "S:908ecf8e36e3436778c2e5da790221d51663fc7e,",
-        "body.medium.large": "S:b1dbcf4e4c6ea12e7ae40c38489faea42532bbf2,",
-        "body.medium.medium": "S:a46f68764737e714b305bb13c6611f12bc869e6f,",
-        "body.medium.small": "S:ab3eb824a8cea231066503fce70cad4c61338601,",
-        "body.regular.large": "S:4d52e4ddfb049df1e12a48ccd90c8fdc32709d74,",
-        "body.regular.medium": "S:50dca9559b654f4d6cdc91c2a0f5c70eccb29d50,",
-        "body.regular.small": "S:4da1d765febec3a5d63afdf0f4372969ccccd317,",
-        "body.secondary.large": "S:f3d4c4e024d768c9eb008e1936adc847577ef575,",
-        "body.secondary.medium": "S:32275a705ed8d1814cfd08013aced762a01c2a25,",
-        "body.secondary.small": "S:f48e995d39efe2703f7942ced180f703c8864785,",
-        "label.bold.medium": "S:5bb3cc16c47cd5dc488812efbf3c406a2d1b6335,",
-        "label.bold.small": "S:523314952ac45f445f794c7fcac893b0c35cc352,",
-        "label.medium.medium": "S:8b2ed08a70235d58e2d866bc356f1497d1f7506c,",
-        "label.medium.small": "S:8b59a1d4e939a86b0e26eddb4dbfd29c97ba987e,",
-        "label.regular.medium": "S:ea8ad81d9cae13e133e7e0d845994fc563c544e8,",
-        "label.regular.small": "S:f088d8a104c0598570dee637e4d62f0bb2dde079,",
-        "label.secondary.medium": "S:3d4cc4b8994a6de9302b798deaae801767991488,",
-        "label.secondary.small": "S:325ba91955983cf4d1afc9557bdbf8022046455e,",
-        "component.accordion.contained.box-shadow": "S:ad139589a39bebde7f5080b3ee1d5903701a76d0,",
-        "component.alert.banner.box-shadow": "S:c20f3ba1f47cc0c78d21880a66ccfef2cff8b5ca,",
-        "component.alert.toast.box-shadow": "S:af8e2dfa5c8f5b8df122f768d3a3f5d6c29c6ca8,",
-        "component.avatar.box-shadow": "S:7fac0230ee004343a5daf4367505aa41d16b2367,",
-        "component.badge.box-shadow": "S:20c92bf3d46274603ac48521ca6a15161dc5e5d9,",
-        "component.button.box-shadow": "S:4e63b09c5b8ff4e8c07854d58029a307c2e9c198,",
-        "component.card.box-shadow": "S:92ffde1a81d0b7eba31be3931cf26f5c3756c371,",
-        "component.checkbox.box-shadow": "S:072fdad54c7a306093c0c8298b3b6aa129a36ca6,",
-        "component.date-picker.box-shadow": "S:64ff2d7559ce084e93cbfda18b92ab6cb1043d79,",
-        "component.drawer.box-shadow": "S:406f6c868b6fbc44fc9c1688bb57d2e53d7d1cbd,",
-        "component.file-upload.box-shadow": "S:743ec6c60d7968b0c7cb3ce5810c42063977e3a8,",
-        "component.form-control.box-shadow": "S:d661b4111c7294cba41c6ed243205bdb4af4328f,",
-        "component.listbox.box-shadow": "S:7cc8a5f2d5c999411e0eaa64278b3aa0fcd133c3,",
-        "component.modal.box-shadow": "S:1c047070192d7e324893d4c28367fb8c6d7fba2d,",
-        "component.pagination.item-active.box-shadow": "S:118b196a3f1fa22838ba3295cffc76e128def993,",
-        "component.radio.box-shadow": "S:e323f289c8ee099698c0ed0b87bdcb01d8f3e5ee,",
-        "component.range.thumb.box-shadow": "S:21ed9a706428db7456fb4f582a875fec10734806,",
-        "component.sheet.box-shadow": "S:0d45e10a935bd52ddaab4c527bbe42794d2850d1,",
-        "component.table.box-shadow": "S:533c5b4243e72a2f45d971fc1b6f8a7e7931d2b8,",
-        "component.tabs.contained.item.box-shadow": "S:39112aad329aef7bf53be785a813ba8cc6aae2b4,",
-        "component.tag.box-shadow": "S:058491b186fd3566f38d7abecc1e396d80b0c057,",
-        "component.toggle.thumb.box-shadow": "S:938dd8e3b19afa1a00d5252d48cb417a253df06b,",
-        "component.toggle.box-shadow": "S:0192e1465e22904654221d319fa2d958288da223,",
-        "component.tooltip.box-shadow": "S:4c01a3cba6e74c2307999cd85b8a2eeee316b5b4,",
-        "box-shadow.none": "S:d5145531e4c0857f986f6d2ba1ab485936edb55d,",
-        "box-shadow.global": "S:00b4357d1e8f118e88f6439d31dc8ff4c4fc3ed4,",
-        "box-shadow.small": "S:702e3447885f4254d1814bc9770a5ba745a9d2ec,",
-        "box-shadow.medium": "S:02b1bc42bb56c14ba6dc6ac688213a8e423a7631,",
-        "box-shadow.large": "S:c8fee53d8da4ad68cc3accbee8120fee8ffd9af3,",
-        "box-shadow.x-large": "S:c5f262a7745fd1769dab05f65bae4c5d808e4c8e,"
-      },
+      "$figmaStyleReferences": {},
       "$figmaVariableReferences": {
         "color.brand.primary": "e207f76a0de0ecb0926b9f759363b3e876e07b79",
         "color.brand.secondary": "0422617f5aa4ab6e0ebf32ae2cd6aac18b9f4afc",
@@ -26039,42 +25819,12 @@
       "group": "Partnerbank",
       "selectedTokenSets": {
         "Primitives/Base": "source",
+        "Primitives/Mastercard": "source",
         "Primitives/Unify": "source",
         "Primitives/Partnerbank": "source",
         "Theme/Partnerbank/Dark": "enabled"
       },
-      "$figmaStyleReferences": {
-        "component.accordion.contained.box-shadow": "S:ad139589a39bebde7f5080b3ee1d5903701a76d0,",
-        "component.alert.banner.box-shadow": "S:c20f3ba1f47cc0c78d21880a66ccfef2cff8b5ca,",
-        "component.alert.toast.box-shadow": "S:af8e2dfa5c8f5b8df122f768d3a3f5d6c29c6ca8,",
-        "component.avatar.box-shadow": "S:7fac0230ee004343a5daf4367505aa41d16b2367,",
-        "component.badge.box-shadow": "S:20c92bf3d46274603ac48521ca6a15161dc5e5d9,",
-        "component.button.box-shadow": "S:4e63b09c5b8ff4e8c07854d58029a307c2e9c198,",
-        "component.card.box-shadow": "S:92ffde1a81d0b7eba31be3931cf26f5c3756c371,",
-        "component.checkbox.box-shadow": "S:072fdad54c7a306093c0c8298b3b6aa129a36ca6,",
-        "component.date-picker.box-shadow": "S:64ff2d7559ce084e93cbfda18b92ab6cb1043d79,",
-        "component.drawer.box-shadow": "S:406f6c868b6fbc44fc9c1688bb57d2e53d7d1cbd,",
-        "component.file-upload.box-shadow": "S:743ec6c60d7968b0c7cb3ce5810c42063977e3a8,",
-        "component.form-control.box-shadow": "S:d661b4111c7294cba41c6ed243205bdb4af4328f,",
-        "component.listbox.box-shadow": "S:7cc8a5f2d5c999411e0eaa64278b3aa0fcd133c3,",
-        "component.modal.box-shadow": "S:1c047070192d7e324893d4c28367fb8c6d7fba2d,",
-        "component.pagination.item-active.box-shadow": "S:118b196a3f1fa22838ba3295cffc76e128def993,",
-        "component.radio.box-shadow": "S:e323f289c8ee099698c0ed0b87bdcb01d8f3e5ee,",
-        "component.range.thumb.box-shadow": "S:21ed9a706428db7456fb4f582a875fec10734806,",
-        "component.sheet.box-shadow": "S:0d45e10a935bd52ddaab4c527bbe42794d2850d1,",
-        "component.table.box-shadow": "S:533c5b4243e72a2f45d971fc1b6f8a7e7931d2b8,",
-        "component.tabs.contained.item.box-shadow": "S:39112aad329aef7bf53be785a813ba8cc6aae2b4,",
-        "component.tag.box-shadow": "S:058491b186fd3566f38d7abecc1e396d80b0c057,",
-        "component.toggle.thumb.box-shadow": "S:938dd8e3b19afa1a00d5252d48cb417a253df06b,",
-        "component.toggle.box-shadow": "S:0192e1465e22904654221d319fa2d958288da223,",
-        "component.tooltip.box-shadow": "S:4c01a3cba6e74c2307999cd85b8a2eeee316b5b4,",
-        "box-shadow.none": "S:d5145531e4c0857f986f6d2ba1ab485936edb55d,",
-        "box-shadow.global": "S:00b4357d1e8f118e88f6439d31dc8ff4c4fc3ed4,",
-        "box-shadow.small": "S:702e3447885f4254d1814bc9770a5ba745a9d2ec,",
-        "box-shadow.medium": "S:02b1bc42bb56c14ba6dc6ac688213a8e423a7631,",
-        "box-shadow.large": "S:c8fee53d8da4ad68cc3accbee8120fee8ffd9af3,",
-        "box-shadow.x-large": "S:c5f262a7745fd1769dab05f65bae4c5d808e4c8e,"
-      },
+      "$figmaStyleReferences": {},
       "$figmaVariableReferences": {
         "color.brand.primary": "e207f76a0de0ecb0926b9f759363b3e876e07b79",
         "color.brand.secondary": "0422617f5aa4ab6e0ebf32ae2cd6aac18b9f4afc",
